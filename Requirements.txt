@@ -1,1 +1,5 @@
-mung itey
+nurpy
+os
+mathplorib
+torchvision
+cv4
